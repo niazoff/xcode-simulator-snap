@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xcode Simulator Snap"
+  short_description: "Capture a single Xcode Simulator screenshot"
+  icon_small: "./assets/simulator-icon-64.png"
+  icon_large: "./assets/simulator-icon.png"
+  default_prompt: "Use $xcode-simulator-snap to capture a fresh simulator screenshot."
